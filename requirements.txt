@@ -1,0 +1,26 @@
+# ============================================================================
+# File: requirements.txt
+# Mục đích: Liệt kê các thư viện Python cần thiết để cài đặt vào môi trường ảo (.venv)
+#           giúp dự án Quản lý Sinh viên chạy đúng phiên bản trên mọi máy.
+# ============================================================================
+
+# Framework chính dùng để xây dựng hệ thống REST API và tự động sinh tài liệu Swagger (/docs)
+fastapi==0.115.6
+
+# Web server ASGI dùng để khởi chạy ứng dụng FastAPI (lệnh: uvicorn api.app.main:app --reload)
+uvicorn==0.34.0
+
+# Driver kết nối trực tiếp tới hệ quản trị cơ sở dữ liệu PostgreSQL để thực thi câu lệnh raw SQL
+psycopg2-binary==2.9.9
+
+# Thư viện đọc các biến cấu hình nhạy cảm (host, port, tên DB, mật khẩu...) từ file .env
+python-dotenv==1.0.1
+
+# Thư viện bắt buộc của FastAPI để xử lý dữ liệu upload file dạng multipart/form-data (upload ảnh sinh viên)
+python-multipart==0.0.20
+
+# Thư viện kiểm tra tính hợp lệ (validate) kiểu dữ liệu đầu vào/đầu ra JSON cho các Schema
+pydantic==2.10.4
+
+# Thư viện bổ trợ cho kiểu EmailStr của Pydantic để kiểm tra đúng định dạng địa chỉ email
+email-validator==2.2.0
